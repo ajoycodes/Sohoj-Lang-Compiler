@@ -1,0 +1,13 @@
+btw Declarations, assignments, arithmetic and precedence
+scene
+    dhori a;
+    dhori b = 2.5;
+    a = 2 + 3 * 4;
+    post "Arithmetic demo";
+    post a;
+    post (2 + 3) * 4;
+    post a - 5;
+    post a / 4;
+    post a % 4;
+    post -b;
+tata

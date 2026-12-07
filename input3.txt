@@ -1,0 +1,24 @@
+btw Loop forms and function declaration/call detection
+kaj jog(a, b) {
+    neo a + b;
+}
+
+kaj shuru() {
+    neo 1;
+}
+
+scene
+    dhori n = 3;
+
+    ghuro (i = 1 theke n) {
+        post "Counting";
+    }
+    post i;
+
+    cholbe (n beshi 0) {
+        post "This while body is not printed";
+    }
+
+    jog(n, 2);
+    shuru();
+tata

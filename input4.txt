@@ -1,0 +1,8 @@
+btw Error demonstration
+scene
+    dhori a = 5;
+    dhori a = 7;
+    b = 2;
+    post c;
+    post 10 / 0;
+tata

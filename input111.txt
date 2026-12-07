@@ -1,0 +1,34 @@
+btw Sohoj lab demo
+kaj jog(a, b) {
+    neo a + b;
+}
+
+scene
+    dhori m = 7;
+    dhori r = 2.5;
+    m = m + 1;
+    post m + r * 2;
+    post m ontoto 8 ar na 0;
+
+    jodi (m beshi 10) {
+        post "Above ten";
+    } nah jodi (m soman 8) {
+        post "Exactly eight";
+    } nah {
+        post "Other mark";
+    }
+
+    mood (m) {
+        7: { post "Seven"; }
+        8: { post "Matched case eight"; }
+        idk: { post "No matching case"; }
+    }
+
+    ghuro (i = 1 theke 3) {
+        post "Counting";
+    }
+    cholbe (m beshi 0) {
+        post "This while body is only checked";
+    }
+    jog(m, r);
+tata

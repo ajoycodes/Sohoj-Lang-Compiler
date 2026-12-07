@@ -70,7 +70,6 @@ item:
 
 statements:
         | statements statement
-        | statements error ';'          { yyerrok; }
         ;
 
 statement:

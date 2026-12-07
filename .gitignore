@@ -3,3 +3,7 @@ sohoj.tab.c
 sohoj.tab.h
 sohoj
 .DS_Store
+*.tab.c
+*.tab.h
+Compiler Test/run
+Compiler Test/oddEven/ru

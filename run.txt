@@ -1,0 +1,4 @@
+bison -d sohoj.y
+flex sohoj.l
+gcc sohoj.tab.c lex.yy.c -o sohoj
+./sohoj

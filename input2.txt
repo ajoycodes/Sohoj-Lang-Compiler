@@ -1,0 +1,34 @@
+ps
+Decisions, comparisons and Boolean expressions
+ps
+scene
+    dhori m = 75;
+
+    jodi (m ontoto 80) {
+        post "Distinction";
+    } nah jodi (m ontoto 60 ar m kom 80) {
+        post "Pass";
+    } nah {
+        post "Try again";
+    }
+
+    jodi (m beshi 90 ba m soman 100) {
+        post "Top score";
+    } nah {
+        post "Below 91";
+    }
+
+    post na (m osoman 75);
+    post m borojor 75;
+
+    mood (m) {
+        60: { post "Sixty"; }
+        75: { post "Matched seventy-five"; }
+        idk: { post "Other score"; }
+    }
+
+    mood (2) {
+        1: { post "One"; }
+        idk: { post "Default case"; }
+    }
+tata
